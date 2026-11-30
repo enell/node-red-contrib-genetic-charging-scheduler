@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1795727114459,
+  "lastUpdate": 1796075112375,
   "repoUrl": "https://github.com/enell/node-red-contrib-genetic-charging-scheduler",
   "entries": {
     "Calculate": [
@@ -16058,6 +16058,37 @@ window.BENCHMARK_DATA = {
             "range": "±0.45%",
             "unit": "ops/sec",
             "extra": "94 samples"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "7f11520e014bd18201b8fb605858a718303ca1f7",
+          "message": "chore(deps): update dependency eslint to v10.16.0 (#668)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-11-30T21:44:35Z",
+          "tree_id": "607f49c85ceae725cf777429074ae7bb2d757d6b",
+          "url": "https://github.com/enell/node-red-contrib-genetic-charging-scheduler/commit/7f11520e014bd18201b8fb605858a718303ca1f7"
+        },
+        "date": 1796075109897,
+        "tool": "benchmarkjs",
+        "benches": [
+          {
+            "name": "calculate schedule",
+            "value": 1151516,
+            "range": "±3.12%",
+            "unit": "ops/sec",
+            "extra": "92 samples"
           }
         ]
       }
