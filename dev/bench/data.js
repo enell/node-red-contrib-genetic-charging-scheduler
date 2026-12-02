@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796187320386,
+  "lastUpdate": 1796252561323,
   "repoUrl": "https://github.com/enell/node-red-contrib-genetic-charging-scheduler",
   "entries": {
     "Calculate": [
@@ -16151,6 +16151,37 @@ window.BENCHMARK_DATA = {
             "range": "±0.49%",
             "unit": "ops/sec",
             "extra": "97 samples"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "dc6c03ff47bdd04d97d0dab118cd1700d07374e1",
+          "message": "chore(deps): update dependency cpx2 to v9.1.1 (#671)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-02T23:02:03Z",
+          "tree_id": "d37fc7b7e0428319521bee218c2a55119f91b187",
+          "url": "https://github.com/enell/node-red-contrib-genetic-charging-scheduler/commit/dc6c03ff47bdd04d97d0dab118cd1700d07374e1"
+        },
+        "date": 1796252558977,
+        "tool": "benchmarkjs",
+        "benches": [
+          {
+            "name": "calculate schedule",
+            "value": 1427709,
+            "range": "±0.74%",
+            "unit": "ops/sec",
+            "extra": "98 samples"
           }
         ]
       }
