@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796094150019,
+  "lastUpdate": 1796187320386,
   "repoUrl": "https://github.com/enell/node-red-contrib-genetic-charging-scheduler",
   "entries": {
     "Calculate": [
@@ -16120,6 +16120,37 @@ window.BENCHMARK_DATA = {
             "range": "±2.32%",
             "unit": "ops/sec",
             "extra": "94 samples"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "58a0e9ff26061c6cb8be3badf3f4dd65a0363bc9",
+          "message": "chore(deps): update actions/setup-node action to v7.2.0 (#672)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-02T04:54:51Z",
+          "tree_id": "96c28b25a18c48e07448ad7da297ab8e2ba08817",
+          "url": "https://github.com/enell/node-red-contrib-genetic-charging-scheduler/commit/58a0e9ff26061c6cb8be3badf3f4dd65a0363bc9"
+        },
+        "date": 1796187318601,
+        "tool": "benchmarkjs",
+        "benches": [
+          {
+            "name": "calculate schedule",
+            "value": 1925257,
+            "range": "±0.49%",
+            "unit": "ops/sec",
+            "extra": "97 samples"
           }
         ]
       }
