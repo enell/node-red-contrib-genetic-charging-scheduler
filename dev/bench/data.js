@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796418423591,
+  "lastUpdate": 1796438276348,
   "repoUrl": "https://github.com/enell/node-red-contrib-genetic-charging-scheduler",
   "entries": {
     "Calculate": [
@@ -16244,6 +16244,37 @@ window.BENCHMARK_DATA = {
             "range": "±0.74%",
             "unit": "ops/sec",
             "extra": "94 samples"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "aca2c7a3cdfb8b0627b10fb3000eec429fcbfb1b",
+          "message": "chore(deps): update dependency prettier to v3.10.2 (#673)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-05T02:37:17Z",
+          "tree_id": "0743615ac7a7739b716fd4b76d5cacbb4788df7c",
+          "url": "https://github.com/enell/node-red-contrib-genetic-charging-scheduler/commit/aca2c7a3cdfb8b0627b10fb3000eec429fcbfb1b"
+        },
+        "date": 1796438274624,
+        "tool": "benchmarkjs",
+        "benches": [
+          {
+            "name": "calculate schedule",
+            "value": 998727,
+            "range": "±1.54%",
+            "unit": "ops/sec",
+            "extra": "93 samples"
           }
         ]
       }
