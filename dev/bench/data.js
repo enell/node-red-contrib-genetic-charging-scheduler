@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796438276348,
+  "lastUpdate": 1796842502605,
   "repoUrl": "https://github.com/enell/node-red-contrib-genetic-charging-scheduler",
   "entries": {
     "Calculate": [
@@ -16275,6 +16275,37 @@ window.BENCHMARK_DATA = {
             "range": "±1.54%",
             "unit": "ops/sec",
             "extra": "93 samples"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "6af4b19a987600c2426e10dceac7c0b7b58095fa",
+          "message": "chore(deps): update dependency semantic-release to v26.0.2 (#675)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-09T18:54:22Z",
+          "tree_id": "aef117996fa0b802e11f90b2568dfe798f33dc71",
+          "url": "https://github.com/enell/node-red-contrib-genetic-charging-scheduler/commit/6af4b19a987600c2426e10dceac7c0b7b58095fa"
+        },
+        "date": 1796842499844,
+        "tool": "benchmarkjs",
+        "benches": [
+          {
+            "name": "calculate schedule",
+            "value": 1834491,
+            "range": "±0.55%",
+            "unit": "ops/sec",
+            "extra": "97 samples"
           }
         ]
       }
