@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797118441711,
+  "lastUpdate": 1797801344333,
   "repoUrl": "https://github.com/enell/node-red-contrib-genetic-charging-scheduler",
   "entries": {
     "Calculate": [
@@ -16399,6 +16399,37 @@ window.BENCHMARK_DATA = {
             "range": "±0.48%",
             "unit": "ops/sec",
             "extra": "97 samples"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "e8d8d959a643788d217819831827ac7a0673cc94",
+          "message": "chore(deps): update dependency node-red to v5.0.12 (#679)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-20T21:15:09Z",
+          "tree_id": "bef6cff186436879165a2967ac8a8129bd95a083",
+          "url": "https://github.com/enell/node-red-contrib-genetic-charging-scheduler/commit/e8d8d959a643788d217819831827ac7a0673cc94"
+        },
+        "date": 1797801342047,
+        "tool": "benchmarkjs",
+        "benches": [
+          {
+            "name": "calculate schedule",
+            "value": 1795636,
+            "range": "±0.66%",
+            "unit": "ops/sec",
+            "extra": "95 samples"
           }
         ]
       }
