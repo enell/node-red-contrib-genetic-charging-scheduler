@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798242550802,
+  "lastUpdate": 1798242566203,
   "repoUrl": "https://github.com/enell/node-red-contrib-genetic-charging-scheduler",
   "entries": {
     "Calculate": [
@@ -16585,6 +16585,37 @@ window.BENCHMARK_DATA = {
             "range": "±0.52%",
             "unit": "ops/sec",
             "extra": "99 samples"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "109f5c3ec7a7a0f7cc94d907d62f736b10ede36b",
+          "message": "chore(deps): update dependency typescript-eslint to v8.77.0 (#685)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-25T23:48:43Z",
+          "tree_id": "041957bac241b14accebe3d6115bb45814a6e46c",
+          "url": "https://github.com/enell/node-red-contrib-genetic-charging-scheduler/commit/109f5c3ec7a7a0f7cc94d907d62f736b10ede36b"
+        },
+        "date": 1798242563462,
+        "tool": "benchmarkjs",
+        "benches": [
+          {
+            "name": "calculate schedule",
+            "value": 1388960,
+            "range": "±0.87%",
+            "unit": "ops/sec",
+            "extra": "95 samples"
           }
         ]
       }
